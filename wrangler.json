@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "d1-convera-website",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "2148a9d7-7952-43e5-b179-f91e39c50210",
+			"database_name": "d1-convera-db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
